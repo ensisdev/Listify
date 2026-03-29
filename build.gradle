@@ -1,0 +1,11 @@
+// Root build — tüm versiyonları tek komutla build eder
+plugins {
+    id 'fabric-loom' version '1.10-SNAPSHOT' apply false
+}
+
+// ./gradlew buildAll → tüm versiyonlar
+task buildAll {
+    group = 'build'
+    description = 'Builds all Minecraft version jars'
+    dependsOn subprojects.collect { it.tasks.matching { it.name == 'build' } }
+}

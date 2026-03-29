@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        maven { url 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'listify'
+
+// Her versiyon ayrı bir subproject
+include 'versions:1.20.1'
+include 'versions:1.21.1'
+include 'versions:1.21.5'

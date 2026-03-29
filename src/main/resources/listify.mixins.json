@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "com.listify.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "KeyboardMixin",
+    "ScreenKeyboardMixin",
+    "SelectWorldScreenMixin",
+    "SelectWorldScreenAccessor",
+    "WorldListWidgetMixin",
+    "WorldListWidgetAccessor",
+    "WorldEntryAccessor",
+    "WorldEntryMixin",
+    "MultiplayerScreenMixin",
+    "MultiplayerScreenAccessor",
+    "ServerListWidgetMixin",
+    "MultiplayerServerListWidgetAccessor",
+    "ServerEntryAccessor",
+    "ServerEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

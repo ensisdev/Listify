@@ -1,0 +1,1 @@
+apply from: rootProject.file('stonecutter-common.gradle')

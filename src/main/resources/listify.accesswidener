@@ -1,0 +1,7 @@
+accessWidener v2 named
+
+# Screen.addDrawableChild — protected → accessible
+accessible method net/minecraft/client/gui/screen/Screen addDrawableChild (Lnet/minecraft/client/gui/Element;)Lnet/minecraft/client/gui/Element;
+
+# MultiplayerScreen.serverList — private → accessible
+accessible field net/minecraft/client/gui/screen/multiplayer/MultiplayerScreen serverList Lnet/minecraft/client/option/ServerList;
